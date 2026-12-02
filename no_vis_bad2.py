@@ -41,7 +41,8 @@ def robot_choose(x, y, x_velocity, y_velocity, x_acceleration, y_acceleration, q
                                  x=x, y=y, x_velocity=x_velocity, y_velocity=y_velocity,
                                  x_acceleration=x_acceleration, y_acceleration=y_acceleration)
 
-def robot_choose_logic1(chosen_t, x, y, x_velocity, y_velocity, q1, q2, q1_velocity, q2_velocity):
+def robot_choose_logic1(chosen_t, x, y, x_velocity, y_velocity, x_acceleration, y_acceleration, q1, q2, q1_velocity,
+                        q2_velocity, q1_acceleration, q2_acceleration):
     if chosen_t == 1:
         q1 = []
         q2 = []
